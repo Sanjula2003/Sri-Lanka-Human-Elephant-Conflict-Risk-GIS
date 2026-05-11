@@ -1,0 +1,11 @@
+district,latitude,longitude,date,season,elephant_sightings,crop_damage_reports,water_source_distance_km,forest_cover_percent,human_population_density,previous_conflicts,risk_level
+Anuradhapura,8.3114,80.4037,2025-01-05,Dry,18,12,3.5,42,140,9,High
+Polonnaruwa,7.9403,81.0188,2025-01-06,Dry,15,10,4.0,48,120,8,High
+Hambantota,6.1241,81.1185,2025-01-07,Dry,12,7,5.5,36,180,6,Medium
+Monaragala,6.8728,81.3507,2025-01-08,Dry,20,15,2.8,55,90,10,High
+Ampara,7.2917,81.6724,2025-01-09,Wet,11,5,6.0,40,160,5,Medium
+Kurunegala,7.4863,80.3647,2025-01-10,Wet,7,3,7.5,28,300,3,Low
+Batticaloa,7.7102,81.6924,2025-01-11,Wet,14,8,4.5,46,110,7,Medium
+Trincomalee,8.5874,81.2152,2025-01-12,Dry,17,11,3.2,52,130,9,High
+Badulla,6.9934,81.0550,2025-01-13,Wet,8,4,6.8,31,220,4,Low
+Matale,7.4675,80.6234,2025-01-14,Dry,13,6,5.0,38,190,5,Medium
